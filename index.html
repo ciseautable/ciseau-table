@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remets la phrase en ordre – Aliments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="card">
+      <header>
+        <h1>Remets la phrase dans le bon ordre</h1>
+        <div style="text-align:right;">
+          <div class="label" style="margin:0;">Thème</div>
+          <strong>Aliments</strong>
+        </div>
+      </header>
+
+      <p class="tiny">Appuie sur chaque mot pour construire la phrase. Les couleurs rappellent la grammaire : jaune = sujet, vert = verbe, orange = complément.</p>
+
+      <div class="section">
+        <p class="label">Banque de mots</p>
+        <div id="bank" class="bank"></div>
+      </div>
+
+      <div class="section">
+        <p class="label">Ta phrase</p>
+        <div id="answer" class="answer"></div>
+      </div>
+
+      <div class="actions">
+        <button id="checkBtn">Vérifier</button>
+        <button id="resetBtn" class="secondary">Réinitialiser</button>
+        <button id="nextBtn" class="secondary">Phrase suivante</button>
+      </div>
+
+      <div id="status" class="status" aria-live="polite"></div>
+      <div class="tiny" id="progress"></div>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
